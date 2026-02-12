@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👨🏽‍💻 Fabio Thieres
 
-<!--
-**fabiothieres-fmp/fabiothieres-fmp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Desenvolvedor Front-end`**
 
-Here are some ideas to get you started:
+👋 Olá! Me chamo Fabio, tenho 19 anos e moro em Florianópolis - SC. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Faculdade Municipal de Palhoça. Esse perfil foi criado como um perfil secundário para registrar meus projetos e estudos na faculdade.
+<div> 
+  <a href="https://instagram.com/thieresz" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <a href = "mailto:fabiohenriquethieres@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/fabio-thieres-00b320265" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
